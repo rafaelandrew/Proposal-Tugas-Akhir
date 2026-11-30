@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.2)  3 NOV 2026 10:03
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.2)  30 NOV 2026 10:54
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**"c:/Users/ASANI/OneDrive - UNIKA ATMA JAYA/7. Matkul Semester 7/SFT 405 - PROPOSAL TUGAS AKHIR/proposal-ta/proposal.tex"
-(c:/Users/ASANI/OneDrive - UNIKA ATMA JAYA/7. Matkul Semester 7/SFT 405 - PROPOSAL TUGAS AKHIR/proposal-ta/proposal.tex
+**"c:/Users/ASANI/OneDrive - UNIKA ATMA JAYA/7. Matkul Semester 7/SFT 405 - PROPOSAL TUGAS AKHIR/proposal-ta-andrew/proposal.tex"
+(c:/Users/ASANI/OneDrive - UNIKA ATMA JAYA/7. Matkul Semester 7/SFT 405 - PROPOSAL TUGAS AKHIR/proposal-ta-andrew/proposal.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
 (c:/texlive/2026/texmf-dist/tex/latex/base/report.cls
@@ -1025,8 +1025,23 @@ LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7> not available
  (./b1-bab1.tex
 BAB 1.
 
-Underfull \hbox (badness 3302) in paragraph at lines 36--46
-\T1/ptm/m/n/12 per-syaratan yang dite-tap-kan. Permasalahan-permasalahan ini tidak hanya
+Underfull \hbox (badness 1331) in paragraph at lines 19--27
+\T1/ptm/m/n/12 meru-pakan isu yang juga di-iden-ti-fikasi dalam berba-gai peneli-tian ter-dahulu.
+ []
+
+
+Underfull \hbox (badness 1755) in paragraph at lines 19--27
+\T1/ptm/m/it/12 real-time\T1/ptm/m/n/12 , serta risiko ke-sala-han in-put ni-lai. Se-jalan den-gan hal terse-but,
+ []
+
+
+Underfull \hbox (badness 1448) in paragraph at lines 19--27
+\T1/ptm/m/n/12 men-gak-i-batkan keter-lam-batan pengumpu-lan data, keti-dakaku-ratan pen-catatan,
+ []
+
+
+Underfull \hbox (badness 1253) in paragraph at lines 35--52
+\T1/ptm/m/n/12 pelak-sanaan, ke-ti-adaan sarana pe-man-tauan ter-in-te-grasi men-gak-i-batkan 50,0%
  []
 
 [1
@@ -1037,26 +1052,16 @@ Underfull \hbox (badness 3302) in paragraph at lines 36--46
 
 
 ]
-Underfull \hbox (badness 2799) in paragraph at lines 47--59
-\T1/ptm/m/n/12 mon-i-tor-ing alur ma-g-ang yang tersen-tral-isasi dan ter-struk-tur men-jadi su-atu
- []
-
-
-Underfull \hbox (badness 1810) in paragraph at lines 47--59
-\T1/ptm/m/n/12 (skor 4,72) dan kepuasan peng-guna se-cara ke-selu-ruhan (skor 4,90) sete-lah
- []
-
-
-Underfull \hbox (badness 1953) in paragraph at lines 47--59
-\T1/ptm/m/n/12 pen-er-a-pan sis-tem serupa. Den-gan demikian, peneli-tian ini berfokus pada
- []
-
-
-Underfull \hbox (badness 1270) in paragraph at lines 70--73
-\T1/ptm/m/n/12 ad-min-is-trasi ma-g-ang guna men-gu-rangi kom-plek-si-tas ko-or-di-nasi an-tara
+Underfull \hbox (badness 2205) in paragraph at lines 68--72
+[]\T1/ptm/m/n/12 Bagaimana mer-an-cang dan mem-ban-gun sis-tem in-for-masi man-a-je-men
  []
 
 [2]
+Underfull \hbox (badness 4229) in paragraph at lines 72--75
+[]\T1/ptm/m/n/12 Bagaimana tingkat pener-i-maan peng-guna ter-hadap sis-tem in-for-masi
+ []
+
+
 Underfull \hbox (badness 10000) in paragraph at lines 83--86
 \T1/ptm/m/n/12 pendaf-taran ma-g-ang, pelak-sanaan dan bimbin-gan ma-g-ang (ter-ma-suk
  []
@@ -1067,46 +1072,51 @@ Underfull \hbox (badness 1028) in paragraph at lines 87--89
  []
 
 
-Underfull \hbox (badness 3354) in paragraph at lines 99--101
-\T1/ptm/m/n/12 proses ko-or-di-nasi an-tara ma-ha-siswa, pen-gelola ma-g-ang, dan dosen
+Underfull \hbox (badness 1629) in paragraph at lines 97--101
+\T1/ptm/m/n/12 web yang meng-in-te-grasikan, men-go-toma-ti-sasi alur kerja ad-min-is-trasi,
  []
 
 
-Underfull \hbox (badness 2368) in paragraph at lines 108--115
+Underfull \hbox (badness 1215) in paragraph at lines 101--104
+[]\T1/ptm/m/n/12 Mengevaluasi tingkat pener-i-maan peng-guna ter-hadap sis-tem in-for-masi
+ []
+
+
+Underfull \hbox (badness 2368) in paragraph at lines 109--116
 \T1/ptm/m/n/12 bagi ma-ha-siswa. Den-gan demikian, be-ban ad-min-is-tratif da-pat berku-rang,
  []
 
-
-Underfull \hbox (badness 10000) in paragraph at lines 117--127
+[3]
+Underfull \hbox (badness 10000) in paragraph at lines 118--128
 []\T1/ptm/m/n/12 Penelitian ini di-hara-p-kan da-pat mem-berikan kon-tribusi ter-hadap
  []
 
 
-Underfull \hbox (badness 5592) in paragraph at lines 117--127
+Underfull \hbox (badness 5592) in paragraph at lines 118--128
 \T1/ptm/m/n/12 pengem-ban-gan ilmu penge-tahuan di bidang sis-tem in-for-masi, khusus-nya
  []
 
 
-Underfull \hbox (badness 2726) in paragraph at lines 117--127
+Underfull \hbox (badness 2726) in paragraph at lines 118--128
 \T1/ptm/m/n/12 dalam pen-er-a-pan kon-sep per-an-can-gan sis-tem berba-sis ke-bu-tuhan peng-guna
  []
 
 
-Underfull \hbox (badness 5077) in paragraph at lines 117--127
-\T1/ptm/m/n/12 (user-centered) un-tuk menye-le-saikan per-masala-han tata kelola ma-g-ang di
+Underfull \hbox (badness 4699) in paragraph at lines 118--128
+\T1/ptm/m/n/12 (\T1/ptm/m/it/12 user-centered\T1/ptm/m/n/12 ) un-tuk menye-le-saikan per-masala-han tata kelola ma-g-ang di
  []
 
 
-Underfull \hbox (badness 1014) in paragraph at lines 117--127
-\T1/ptm/m/n/12 ma-ha-siswa atau peneliti lain yang ter-tarik mengem-bangkan sis-tem in-for-masi
+Underfull \hbox (badness 2452) in paragraph at lines 118--128
+\T1/ptm/m/n/12 lingkun-gan per-gu-ruan tinggi. Peneli-tian ini juga da-pat men-jadi ref-er-ensi
  []
 
 
-Underfull \hbox (badness 2894) in paragraph at lines 117--127
-\T1/ptm/m/n/12 Test (UAT), dan Sys-tem Us-abil-ity Scale (SUS). Se-lain itu, bagi peneliti
+Underfull \hbox (badness 2617) in paragraph at lines 118--128
+\T1/ptm/m/n/12 yang diper-oleh se-lama perku-li-a-han ke dalam prak-tik ny-ata pengem-ban-gan
  []
 
-[3]) [4]
+) [4]
 \openout2 = `b2-bab2.aux'.
 
  (./b2-bab2.tex
@@ -1173,13 +1183,18 @@ Underfull \hbox (badness 1648) in paragraph at lines 175--184
 
  (./b3-proposal.tex
 BAB 3.
-<gambar/metode.png, id=386, 740.7675pt x 542.025pt>
+<gambar/metode.png, id=387, 740.7675pt x 542.025pt>
 File: gambar/metode.png Graphic file (type png)
 <use gambar/metode.png>
-Package pdftex.def Info: gambar/metode.png  used on input line 29.
+Package pdftex.def Info: gambar/metode.png  used on input line 28.
 (pdftex.def)             Requested size: 311.08632pt x 227.62413pt.
 
-Underfull \hbox (badness 1102) in paragraph at lines 54--60
+Underfull \hbox (badness 1152) in paragraph at lines 42--51
+\T1/ptm/m/n/10.95 kepada ma-ha-siswa, men-cakup pen-ga-juan dan val-i-dasi pendaf-taran, pelak-sanaan dan
+ []
+
+
+Underfull \hbox (badness 1102) in paragraph at lines 53--59
 \T1/ptm/m/n/10.95 ran-can-gan ba-sis data, ran-can-gan an-tar-muka, dan ma-triks peran ter-hadap izin ak-ses
  []
 
@@ -1189,46 +1204,55 @@ Underfull \hbox (badness 1102) in paragraph at lines 54--60
 
 
 ]
-Underfull \hbox (badness 1043) in paragraph at lines 69--80
+Underfull \hbox (badness 1043) in paragraph at lines 68--79
 \T1/ptm/m/it/10.95 test-ing \T1/ptm/m/n/10.95 den-gan teknik \T1/ptm/m/it/10.95 state tran-si-tion \T1/ptm/m/n/10.95 yang memuat kolom tran-sisi, asal, aksi, dan
  []
 
 
-Underfull \hbox (badness 1112) in paragraph at lines 82--91
+Underfull \hbox (badness 1112) in paragraph at lines 81--90
 \T1/ptm/m/n/10.95 Sis-tem In-for-masi Unika Atma Jaya, yaitu ma-ha-siswa, Ko-or-di-na-tor Ma-g-ang, Dosen
  []
 
 [12 <./gambar/metode.png>]
-Underfull \hbox (badness 4872) in paragraph at lines 130--134
+Underfull \hbox (badness 4872) in paragraph at lines 129--133
 \T1/ptm/m/n/10.95 bu-tir di-hi-tung den-gan mem-bagi to-tal bobot jawa-ban den-gan jum-lah re-spon-den,
  []
 
 [13]
-Underfull \hbox (badness 3657) in paragraph at lines 150--156
+Underfull \hbox (badness 3657) in paragraph at lines 149--155
 \T1/ptm/m/n/10.95 68 yang lazim di-gu-nakan se-ba-gai batas \T1/ptm/m/it/10.95 us-abil-ity \T1/ptm/m/n/10.95 rata-rata. Karena skor SUS
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 177--177
+LaTeX Warning: Reference `rq:rancang' on page 1 undefined on input line 176.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 176--176
 []|\T1/ptm/m/n/10.95 Kebutuhan fung-sional dan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 177--177
+Underfull \hbox (badness 10000) in paragraph at lines 176--176
 \T1/ptm/m/n/10.95 non-fungsional, ran-can-gan sis-tem
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 177--177
+LaTeX Warning: Reference `rq:otomasi' on page 1 undefined on input line 176.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 176--176
 []|\T1/ptm/m/n/10.95 Pemodelan alur kerja, \T1/ptm/m/it/10.95 black-box
  []
 
 
-Underfull \hbox (badness 4341) in paragraph at lines 181--184
+LaTeX Warning: Reference `rq:efektivitas' on page 1 undefined on input line 176.
+
+
+Underfull \hbox (badness 4341) in paragraph at lines 180--183
 []\T1/ptm/m/n/10.95 Rencana pelak-sanaan peneli-tian dis-usun se-lama enam bu-lan se-ba-gaimana
  []
 
-) [14] [15]
+[14]) [15]
 \openout2 = `xx-daftarpustaka.aux'.
 
  (./xx-daftarpustaka.tex (./proposal.bbl)) [16
@@ -1243,22 +1267,26 @@ enddocument/afterlastpage (AED): lastpage setting LastPage.
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
+
+
+LaTeX Warning: There were undefined references.
+
 Package rerunfilecheck Info: File `proposal.out' has not changed.
 (rerunfilecheck)             Checksum: 620C1C180400135C7A3AB34D8E9543C5;5974.
  ) 
 Here is how much of TeX's memory you used:
- 31063 strings out of 467524
- 568065 string characters out of 5423188
+ 31062 strings out of 467524
+ 568094 string characters out of 5423188
  1068880 words of memory out of 5000000
- 59280 multiletter control sequences out of 15000+600000
+ 59281 multiletter control sequences out of 15000+600000
  680807 words of font info for 126 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 89i,12n,107p,1712b,688s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 89i,12n,107p,1719b,688s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/symbol/usyr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on proposal.pdf (22 pages, 210078 bytes).
+Output written on proposal.pdf (22 pages, 211067 bytes).
 PDF statistics:
- 520 PDF objects out of 1000 (max. 8388607)
- 439 compressed objects within 5 object streams
- 90 named destinations out of 1000 (max. 500000)
+ 512 PDF objects out of 1000 (max. 8388607)
+ 437 compressed objects within 5 object streams
+ 88 named destinations out of 1000 (max. 500000)
  327 words of extra memory for PDF output out of 10000 (max. 10000000)
 
